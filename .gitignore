@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# IDE settings
+.idea/
+.vscode/
+
+# Credentials and certificates
+.env
+.env.*
+*.pem
+*.key
+
+# Sensitive security data
+reports/
+evidence/
+
+# Operating system files
+.DS_Store
+Thumbs.db
