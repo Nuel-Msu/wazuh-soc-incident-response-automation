@@ -142,3 +142,9 @@ and controlled home lab experimentation.
 
 ### Automated Unit Testing
 ![Unit Tests](screenshots/06-unit-test-results.png)
+
+## Technical Documentation
+
+- [Installation and Configuration](docs/installation.md)
+- [Troubleshooting and Lessons Learned](docs/troubleshooting.md)
+- [Custom Sigma Detection Rule](detection-rules/soc-lab-test-command.yml)
