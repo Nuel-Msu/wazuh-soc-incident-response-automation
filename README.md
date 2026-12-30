@@ -122,3 +122,23 @@ All seven analyzer unit tests passed.
 
 This project was developed for authorized cybersecurity education
 and controlled home lab experimentation.
+
+## Project Demonstrations
+
+### Endpoint Monitoring
+![Endpoint Monitoring](screenshots/01-endpoint-monitoring.png)
+
+### Vulnerability Detection
+![Vulnerability Detection](screenshots/02-vulnerability-detection.png)
+
+### Authentication Detection
+![Authentication Detection](screenshots/03-authentication-detection.png)
+
+### File Integrity Monitoring
+![File Integrity Monitoring](screenshots/04-file-integrity-monitoring.png)
+
+### Custom Sigma Detection
+![Custom Sigma Detection](screenshots/05-custom-sigma-detection.png)
+
+### Automated Unit Testing
+![Unit Tests](screenshots/06-unit-test-results.png)

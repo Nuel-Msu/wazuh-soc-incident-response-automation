@@ -1,0 +1,19 @@
+metadata:
+  title: SOC Lab - Test Command Detected
+  author: SOC Lab Team
+  description: Detects a controlled process execution test.
+logsource:
+  product: soc-lab-detection
+  category: process_creation
+level: low
+status: experimental
+enabled: true
+detection:
+  selection:
+    wazuh.integration.name: windows
+    event.dataset: sysmon
+    event.code: '1'
+    process.command_line|contains: 'SOC-LAB-DETECTION-TEST'
+  condition: selection
+falsepositives:
+  - Authorized SOC lab testing
